@@ -6,7 +6,6 @@ populate the csv file with the desired connection information. An example
 file is included.
 
 ## Prerequisites
-- Windows 10 22H2
 - Python 3.6+
 - Teraterm 4.1.06
 

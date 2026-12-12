@@ -1,3 +1,6 @@
+> **Archived 2026-12-12.** This project is no longer maintained and is kept for history.
+> It may not work with current software.
+
 # TeraTerm AutoLauncher
 
 This tool contains 3 custom ttl files used to launch serial, ssh, and custom ipv4 
